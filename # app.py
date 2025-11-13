@@ -25,3 +25,5 @@ if __name__ == "__main__":
     print(f"Blinding factor: {blinding}")
     print(f"Commitment: {commitment}")
     print("✅ Commitment generated successfully")
+from web3 import __version__ as w3v
+print("web3.py version:", w3v)
