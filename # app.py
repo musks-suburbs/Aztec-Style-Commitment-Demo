@@ -25,3 +25,6 @@ if __name__ == "__main__":
     print(f"Blinding factor: {blinding}")
     print(f"Commitment: {commitment}")
     print("✅ Commitment generated successfully")
+if len(value) > 32:
+    print("Value too long, must be <= 32 chars")
+    sys.exit(1)
