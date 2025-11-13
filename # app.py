@@ -25,3 +25,4 @@ if __name__ == "__main__":
     print(f"Blinding factor: {blinding}")
     print(f"Commitment: {commitment}")
     print("✅ Commitment generated successfully")
+open("log.txt", "a").write(commitment + "\n")
