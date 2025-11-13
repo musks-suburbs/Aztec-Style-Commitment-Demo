@@ -25,3 +25,6 @@ if __name__ == "__main__":
     print(f"Blinding factor: {blinding}")
     print(f"Commitment: {commitment}")
     print("✅ Commitment generated successfully")
+if len(blinding) < 5:
+    print("Blinding factor too short")
+    sys.exit(1)
