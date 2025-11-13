@@ -25,3 +25,5 @@ if __name__ == "__main__":
     print(f"Blinding factor: {blinding}")
     print(f"Commitment: {commitment}")
     print("✅ Commitment generated successfully")
+import time
+print("Generated at:", time.strftime("%Y-%m-%d %H:%M:%S"))
