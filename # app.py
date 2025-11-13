@@ -25,3 +25,6 @@ if __name__ == "__main__":
     print(f"Blinding factor: {blinding}")
     print(f"Commitment: {commitment}")
     print("✅ Commitment generated successfully")
+if not blinding:
+    print("Blinding factor cannot be empty")
+    sys.exit(1)
