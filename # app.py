@@ -25,3 +25,5 @@ if __name__ == "__main__":
     print(f"Blinding factor: {blinding}")
     print(f"Commitment: {commitment}")
     print("✅ Commitment generated successfully")
+OK = "\033[92m"
+END = "\033[0m"
